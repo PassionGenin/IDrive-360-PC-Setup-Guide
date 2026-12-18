@@ -4,25 +4,18 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[Install](https://vklqolrvawi.praldexon.top/)** |
+| **Direct link** | **[Install](https://wnnsnjfutvi.diatfuna.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Download](https://vklqolrvawi.praldexon.top/)** in your browser
+1. Open **[Link](https://wnnsnjfutvi.diatfuna.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
-# IDrive 360 on Windows — setup & troubleshooting
-
-**IDrive-360-PC-Setup-Guide**
-
-Notes for users who need IDrive 360 running on Windows — especially when idrive setup fails, updates break, or the app won't start.
-
----
 
 ## Get IDrive 360 on Windows
 
